@@ -5,6 +5,7 @@
         <p>
             <a href="{{ site.url }}">Home</a> 
             <a href="{{ site.url }}{{ site.Blog }}">Blog</a>
+            <a href="https://github.com/{{ site.github_username }}">GitHub</a>
         
             {% for link in site.links %}
                 <a href="{{ site.url }}{{ link[1] }}">{{ link[0] }}</a>
